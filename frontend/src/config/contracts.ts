@@ -1,10 +1,10 @@
 import type { Address } from "viem";
 
 export const NFT_ADDRESS =
-  "0xeF6921a2743Be0953E1855B1F81D330cE97E1Db5" satisfies Address;
+  "0x3F8238584DC01b7Ee465cD8031De855d6064604b" satisfies Address;
 
 export const MARKETPLACE_ADDRESS =
-  "0x27b33F1A4f79346305Fe20779F339D79996569ec" satisfies Address;
+  "0xE6d945a7Ec407699BF5f98C94135D08Dc3F89b5c" satisfies Address;
 
 export const NFT_DEPLOYMENT_BLOCK = BigInt(11_464_454);
 
